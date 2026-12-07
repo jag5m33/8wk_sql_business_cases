@@ -1,10 +1,10 @@
 -- PRINT OUT ALL TABLES:
 SELECT * FROM pizza_names;
 SELECT * FROM pizza_recipes;
-SELECT * FROM customer_orders;
+SELECT * FROM customer_orders_clean;
 SELECT * FROM pizza_toppings;
 SELECT * FROM runners;
-SELECT * FROM runner_orders;
+SELECT * FROM runner_orders_clean;
 
 -- CLEAN THE CUSTOMER_ORDERS TABLE 
 SELECT DISTINCT exclusions FROM customer_orders;
